@@ -4,6 +4,8 @@ A premium pottery & ceramic e-commerce **design concept** — an editorial, luxu
 
 Designed by **Ananya Singha** · Acharya School of Design, Bangalore.
 
+**Live site:** https://ananyasingha909-max.github.io/clayora/
+
 > This is a design showcase. There is no backend or database — no real orders, payments or personal data are processed. Cart, wishlist and orders are stored only in the visitor's own browser (`localStorage`).
 
 ## Pages
