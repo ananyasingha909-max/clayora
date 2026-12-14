@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CLAYORA — Crafted by Earth. Shaped by Hands.</title>
+  <meta name="description" content="CLAYORA is a handmade pottery and ceramic studio. Vases, mugs, tableware, planters and sculptural ceramics — crafted by earth, shaped by hands." />
+  <meta name="theme-color" content="#F3EFE9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2349382D'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='40' fill='%23F3EFE9'%3EC%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.pexels.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__word">
+        <span>C</span><span>L</span><span>A</span><span>Y</span><span>O</span><span>R</span><span>A</span>
+      </div>
+      <div class="preloader__meta">
+        <span>Crafted by Earth. Shaped by Hands.</span>
+        <span class="preloader__count"><b id="loadCount">0</b>%</span>
+      </div>
+      <div class="preloader__bar"><i id="loadBar"></i></div>
+    </div>
+  </div>
+
+  <!-- Page transition curtain -->
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <div class="curtain__mark">CLAYORA</div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <button class="header__burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+      <a href="#/" class="logo" aria-label="CLAYORA home">
+        <span class="logo__word">CLAYORA</span>
+        <span class="logo__sub">Ceramic Studio</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/shop" data-nav="shop">Shop</a>
+        <div class="nav__drop">
+          <a href="#/shop" data-nav="categories" class="nav__drop-trigger">Categories
+            <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <div class="mega" id="mega"></div>
+        </div>
+        <a href="#/about" data-nav="about">About Us</a>
+        <a href="#/contact" data-nav="contact">Contact</a>
+      </nav>
+      <div class="header__icons">
+        <button class="icon-btn" data-open-search aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+        </button>
+        <a href="#/account" class="icon-btn hide-sm" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg>
+        </a>
+        <a href="#/wishlist" class="icon-btn" aria-label="Wishlist" id="wishIcon">
+          <svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20Z"/></svg>
+          <span class="badge" id="wishCount">0</span>
+        </a>
+        <button class="icon-btn" data-open-cart aria-label="Shopping bag" id="bagIcon">
+          <svg viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__bg"></div>
+    <div class="menu__inner">
+      <nav class="menu__links">
+        <a href="#/"><span>01</span>Home</a>
+        <a href="#/shop"><span>02</span>Shop</a>
+        <a href="#/shop?cat=vases"><span>03</span>Vases</a>
+        <a href="#/about"><span>04</span>About Us</a>
+        <a href="#/contact"><span>05</span>Contact</a>
+        <a href="#/account"><span>06</span>Account</a>
+      </nav>
+      <div class="menu__foot">
+        <p>Crafted by Earth.<br/>Shaped by Hands.</p>
+        <a href="mailto:ananyasingha909@gmail.com">ananyasingha909@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search overlay -->
+  <div class="search" id="search" aria-hidden="true">
+    <div class="search__panel">
+      <div class="search__top">
+        <span class="eyebrow">Search the studio</span>
+        <button class="close-btn" data-close-search aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <form class="search__form" id="searchForm" autocomplete="off">
+        <input id="searchInput" type="search" placeholder="Vases, mugs, terracotta…" aria-label="Search products" />
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <div class="search__tags" id="searchTags"></div>
+      <div class="search__results" id="searchResults" data-lenis-prevent></div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__scrim" data-close-cart></div>
+    <aside class="drawer__panel" aria-label="Shopping bag">
+      <div class="drawer__head">
+        <h3>Your Bag <sup id="drawerCount">0</sup></h3>
+        <button class="close-btn" data-close-cart aria-label="Close bag"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="drawer__ship" id="drawerShip"></div>
+      <div class="drawer__body" id="drawerBody" data-lenis-prevent></div>
+      <div class="drawer__foot" id="drawerFoot"></div>
+    </aside>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__scrim" data-close-modal></div>
+    <div class="modal__panel" id="modalPanel" data-lenis-prevent></div>
+  </div>
+
+  <!-- Toasts -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <main id="view" class="view"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
